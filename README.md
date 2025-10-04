@@ -11,7 +11,7 @@ A modern, production-ready Next.js starter template for integrating KiraPay paym
 ### Prerequisites
 
 - Node.js 18+ installed
-- A KiraPay API key ([Get one here](https://kirapay.com))
+- A KiraPay API key ([Get one here](https://dashboard.kira-pay.com/))
 
 ### Installation
 
